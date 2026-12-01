@@ -1024,7 +1024,7 @@ __metadata:
     "@babel/core": "npm:8.0.9"
     "@babel/eslint-parser": "npm:8.0.7"
     "@ffflorian/eslint-config": "npm:1.2.7"
-    "@ffflorian/oxfmt-config": "npm:1.3.0"
+    "@ffflorian/oxfmt-config": "npm:1.5.1"
     "@types/babel__core": "npm:^7"
     "@types/jest": "npm:30.0.0"
     "@types/node": "npm:~26"
@@ -1047,12 +1047,12 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@ffflorian/oxfmt-config@npm:1.3.0":
-  version: 1.3.0
-  resolution: "@ffflorian/oxfmt-config@npm:1.3.0"
+"@ffflorian/oxfmt-config@npm:1.5.1":
+  version: 1.5.1
+  resolution: "@ffflorian/oxfmt-config@npm:1.5.1"
   peerDependencies:
     oxfmt: ">=0.68.0"
-  checksum: 10c0/75c7a7b95e230eb81c5949cf745615643a86a162a989579a957e72b5e2a9b21f8666d1adfe03743353c3a71ea42e80e52e82d9c71d64b25e6f1ec8b553291433
+  checksum: 10c0/646a942d1f50f4a748be661e5c6e0d9cc4a657a2747629ca51aa8cbbd9f257212b9d6a0fbfaf267fcbff98547e4e0dc68975fc2891e4ac5f308e2070fe9cd2dd
   languageName: node
   linkType: hard
 
