@@ -21,7 +21,7 @@
     "eslint-plugin-typescript-sort-keys": "3.3.0",
     "eslint-plugin-unused-imports": "4.4.1",
     "jest": "30.5.2",
-    "oxfmt": "0.75.0",
+    "oxfmt": "0.80.0",
     "oxlint": "1.90.0",
     "ts-jest": "29.4.15",
     "typescript": "6.0.3"
