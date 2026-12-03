@@ -9,6 +9,9 @@ updates:
       - /javascript
       - /typescript
     groups:
+      ffflorian:
+        patterns:
+          - '@ffflorian/*'
       cross-directory-deps:
         group-by: dependency-name
       babel:
