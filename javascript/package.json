@@ -4,7 +4,7 @@
   "devDependencies": {
     "@babel/core": "8.1.3",
     "@babel/eslint-parser": "8.1.2",
-    "@babel/preset-env": "8.0.7",
+    "@babel/preset-env": "8.1.4",
     "@ffflorian/oxfmt-config": "1.5.1",
     "eslint": "8.57.1",
     "eslint-plugin-disable": "2.0.3",
