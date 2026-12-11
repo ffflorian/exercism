@@ -12,7 +12,7 @@ workflows:
         - 'actions/setup-go@v7.1.0'
     '.github/workflows/javascript.yml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-node@v7.1.0'
+        - 'actions/setup-node@v7.2.0'
     '.github/workflows/main.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/python.yml':
@@ -23,7 +23,7 @@ workflows:
         - 'swatinem/rust-cache@v2.9.3'
     '.github/workflows/typescript.yml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-node@v7.1.0'
+        - 'actions/setup-node@v7.2.0'
     '.github/workflows/yarn_update.yml':
         - 'actions/checkout@v7.0.1'
         - 'ffflorian/actions@v1.30.14'
@@ -43,9 +43,9 @@ dependencies:
         commit: 'sha1-d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
         owner_id: 44036562
         repo_id: 192624594
-    'actions/setup-node@v7.1.0':
-        ref: 'v7.1.0'
-        commit: 'sha1-949feb2413d6458794dcd2491c4babbbce0c15c1'
+    'actions/setup-node@v7.2.0':
+        ref: 'v7.2.0'
+        commit: 'sha1-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         owner_id: 44036562
         repo_id: 189476904
     'actions/setup-python@v7.1.0':
