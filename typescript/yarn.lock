@@ -770,16 +770,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@es-joy/jsdoccomment@npm:~1.2.3":
-  version: 1.2.3
-  resolution: "@es-joy/jsdoccomment@npm:1.2.3"
+"@es-joy/jsdoccomment@npm:~1.2.13":
+  version: 1.2.14
+  resolution: "@es-joy/jsdoccomment@npm:1.2.14"
   dependencies:
     "@types/estree": "npm:^1.0.11"
     "@typescript-eslint/types": "npm:^8.74.0"
     comment-parser: "npm:1.4.11"
     esquery: "npm:^1.7.0"
-    jsdoc-type-pratt-parser: "npm:~9.5.0"
-  checksum: 10c0/3d6e36ad02bfc34d6f9dd550b47d8498f1a032bb4ba2287de66f5f63a9e9f807b13b0a8b22ffd2b65376219997fa028e5461a7ff13b410458f25f2dbc2e8a737
+    jsdoc-type-pratt-parser: "npm:~9.5.1"
+  checksum: 10c0/e09fda5f7a87927ce4488ce0878d0a8ee34185f9949db7e3eb4c1357a8dcf8d319f7af798e86f952dd56935083c367e2a5705133931cb84f3da6e1fad38bf6a8
   languageName: node
   linkType: hard
 
@@ -944,7 +944,7 @@ __metadata:
     eslint: "npm:8.57.1"
     eslint-plugin-import: "npm:2.32.0"
     eslint-plugin-jasmine: "npm:4.2.2"
-    eslint-plugin-jsdoc: "npm:65.6.0"
+    eslint-plugin-jsdoc: "npm:65.10.3"
     eslint-plugin-no-unsanitized: "npm:4.1.5"
     eslint-plugin-simple-import-sort: "npm:14.0.0"
     eslint-plugin-sort-keys-fix: "npm:1.1.2"
@@ -4409,12 +4409,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-jsdoc@npm:65.6.0":
-  version: 65.6.0
-  resolution: "eslint-plugin-jsdoc@npm:65.6.0"
+"eslint-plugin-jsdoc@npm:65.10.3":
+  version: 65.10.3
+  resolution: "eslint-plugin-jsdoc@npm:65.10.3"
   dependencies:
     "@es-joy/escodegen": "npm:^5.0.1"
-    "@es-joy/jsdoccomment": "npm:~1.2.3"
+    "@es-joy/jsdoccomment": "npm:~1.2.13"
     "@es-joy/resolve.exports": "npm:1.2.0"
     "@typescript-eslint/utils": "npm:^8.74.0"
     are-docs-informative: "npm:^0.1.1"
@@ -4435,7 +4435,7 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/bf5ae901900e03cf816299fa9f18c4d4500392c4f4a9a83c772b0992156b55d6d7a6475bfe9744ea01d9766dac2761f39f0d09fcd1a5bbc532273c503290c339
+  checksum: 10c0/3ae407f24d5fb527229c342fc07ecc153b7fe66cf1ea8287c5906ee2f672e1172ffee20fb83051005fefa08e713ddbd822e43e78fe94e946191fcdd185a2099c
   languageName: node
   linkType: hard
 
@@ -6743,6 +6743,15 @@ __metadata:
   dependencies:
     "@types/estree": "npm:^1.0.9"
   checksum: 10c0/75fe54ac8ff5ac4e953b6d6f9410decdc5fa34ad57d1dde646cafe837fd9d453f6eaa2bcd99f64ccb377ce13168cfb036c807580281f603b2fbc4b491fac0e2d
+  languageName: node
+  linkType: hard
+
+"jsdoc-type-pratt-parser@npm:~9.5.1":
+  version: 9.5.2
+  resolution: "jsdoc-type-pratt-parser@npm:9.5.2"
+  dependencies:
+    "@types/estree": "npm:^1.0.9"
+  checksum: 10c0/63f69c7fc6db49752256b3e9c3145f5d8d7b33c7038b142b5c5cce73a51717ea7ae48fe8a1dccfeb41111d0b9057d118535c6e1d0ecb4764518a4e3a27b5a454
   languageName: node
   linkType: hard
 
