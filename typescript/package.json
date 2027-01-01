@@ -3,7 +3,7 @@
   "description": "My exercism.org solutions",
   "devDependencies": {
     "@babel/core": "8.1.9",
-    "@babel/eslint-parser": "8.1.2",
+    "@babel/eslint-parser": "8.1.8",
     "@ffflorian/eslint-config": "1.4.7",
     "@ffflorian/oxfmt-config": "1.5.1",
     "@types/babel__core": "^7",
