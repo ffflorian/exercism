@@ -17,6 +17,10 @@ updates:
       babel:
         patterns:
           - '@babel/*'
+      oxc:
+        patterns:
+          - oxfmt
+          - oxlint
       typescript-eslint:
         patterns:
           - '@typescript-eslint/*'
