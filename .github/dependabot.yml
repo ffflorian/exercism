@@ -12,8 +12,6 @@ updates:
       ffflorian:
         patterns:
           - '@ffflorian/*'
-      cross-directory-deps:
-        group-by: dependency-name
       babel:
         patterns:
           - '@babel/*'
@@ -24,6 +22,8 @@ updates:
       typescript-eslint:
         patterns:
           - '@typescript-eslint/*'
+      cross-directory-deps:
+        group-by: dependency-name
     ignore:
       - dependency-name: '@types/node'
         update-types:
